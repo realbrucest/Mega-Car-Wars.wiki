@@ -26,7 +26,7 @@ Welcome to the Mega-Car-Wars wiki!
 ### [Flamethrower]
 
 # Stages
-## [Circuit]
+## [Circuit](/level0-circuit/)
 ## [Desert]
 ## [Snowy]
 
