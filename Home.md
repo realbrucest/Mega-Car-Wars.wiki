@@ -9,6 +9,9 @@ Welcome to the Mega-Car-Wars wiki!
 
 # Enemies
 ## [Tire thrower]
+## [Moving car]
+## [Parked car]
+## [Helicopter]
 
 # Items
 ## [Coins]
