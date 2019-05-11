@@ -8,10 +8,10 @@ Welcome to the Mega-Car-Wars wiki!
 ## [Shop guy]
 
 # Enemies
-## [Tire thrower]
+## [Tire thrower](/realbrucest/Mega-Car-Wars/wiki/Tire-thrower/)
 ## [Moving car](/realbrucest/Mega-Car-Wars/wiki/Moving-car/)
-## [Parked car]
-## [Helicopter]
+## [Parked car](/realbrucest/Mega-Car-Wars/wiki/Parked-car/)
+## [Helicopter](/realbrucest/Mega-Car-Wars/wiki/Helicopter/)
 
 # Items
 ## [Coins]
