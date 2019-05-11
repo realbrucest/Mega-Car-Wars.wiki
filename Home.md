@@ -9,7 +9,7 @@ Welcome to the Mega-Car-Wars wiki!
 
 # Enemies
 ## [Tire thrower]
-## [Moving car]
+## [Moving car](/realbrucest/Mega-Car-Wars/wiki/Moving-car/)
 ## [Parked car]
 ## [Helicopter]
 
